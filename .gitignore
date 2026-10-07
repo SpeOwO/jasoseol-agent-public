@@ -1,0 +1,10 @@
+# 개인 데이터 (커밋 금지)
+profile.md
+references/*
+!references/.gitkeep
+runs/
+out/
+
+__pycache__/
+*.pyc
+.pytest_cache/
